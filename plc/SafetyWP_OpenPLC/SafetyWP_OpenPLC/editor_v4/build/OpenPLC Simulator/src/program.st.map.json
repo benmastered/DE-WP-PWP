@@ -1,0 +1,39 @@
+{
+  "pouOffsets": {
+    "FB_AutoTest": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 1,
+      "endLine": 114
+    },
+    "FB_Rueckfuehrung": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 116,
+      "endLine": 156
+    },
+    "FB_Zweikanal": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 158,
+      "endLine": 189
+    },
+    "FB_Verriegelung": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 191,
+      "endLine": 253
+    },
+    "FB_Zustand": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 255,
+      "endLine": 283
+    },
+    "FB_SafetyWP": {
+      "kind": "FUNCTION_BLOCK",
+      "startLine": 285,
+      "endLine": 546
+    },
+    "main": {
+      "kind": "PROGRAM",
+      "startLine": 548,
+      "endLine": 616
+    }
+  }
+}
