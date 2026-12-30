@@ -1,0 +1,7 @@
+48-V-Endstufe Turboverdichter, Rev 0.3, 30.12.2026 - ENTWURF, NICHT FERTIGEN
+endstufe.kicad_pro oeffnen (KiCad 9). Platine 221.5 x 133 mm, 4 Lagen, 70 um Kupfer,
+0.2 / 0.9 / 0.2 mm Isolation. Bei anderem Abstand Lage 1-2 stimmt die Schleifeninduktivitaet nicht mehr.
+Geprueft in KiCad 9: ERC 0 Fehler (90 Hinweise lib_symbol_mismatch), DRC 0, Abgleich mit Schaltplan 0.
+Nicht geprueft: Erwaermung, 3D-Passung, Originalzeichnungen der Footprints F701, L701, U403,
+Fertigungsregeln des Herstellers fuer 70 um (hier min. 0.2 mm Bahn/Abstand, Bohrung 0.3 mm).
+Rx11/Rx12 (10 Ohm) machen die Schaltflanken langsamer.
