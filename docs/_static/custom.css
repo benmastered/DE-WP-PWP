@@ -1,0 +1,5 @@
+/* Projektname im weissen Kopf der Seitenleiste lesbar machen */
+.wy-side-nav-search > a { color: #1f3a4d; }
+.rst-content table.docutils { margin-bottom: 24px; }
+.rst-content table.docutils th { background-color: #d9e3ea; }
+.rst-content table.docutils td, .rst-content table.docutils th { white-space: normal; vertical-align: top; }
