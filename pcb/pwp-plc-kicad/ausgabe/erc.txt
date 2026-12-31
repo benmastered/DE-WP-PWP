@@ -1,0 +1,181 @@
+ERC-Bericht (2026-12-31T10:29:03+0100, UTF8-kodiert)
+
+***** Schaltplan /
+[label_dangling]: Bezeichner ist mit nichts verbunden
+    ; error
+    @(76.20 mm, 66.04 mm): Bezeichner "24V_F1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 40.64 mm): Globaler Bezeichner "AIN1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 73.66 mm): Globaler Bezeichner "AIN2"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 106.68 mm): Globaler Bezeichner "AIN3"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 139.70 mm): Globaler Bezeichner "AIN4"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 172.72 mm): Globaler Bezeichner "AIN5"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(203.20 mm, 205.74 mm): Globaler Bezeichner "AIN6"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 35.56 mm): Globaler Bezeichner "DI1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 63.50 mm): Globaler Bezeichner "DI2"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 91.44 mm): Globaler Bezeichner "DI3"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 119.38 mm): Globaler Bezeichner "DI4"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 147.32 mm): Globaler Bezeichner "DI5"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 175.26 mm): Globaler Bezeichner "DI6"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 203.20 mm): Globaler Bezeichner "DI7"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(228.60 mm, 231.14 mm): Globaler Bezeichner "DI8"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 88.90 mm): Globaler Bezeichner "DI8"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 106.68 mm): Globaler Bezeichner "DI2"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 109.22 mm): Globaler Bezeichner "DI6"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 111.76 mm): Globaler Bezeichner "DI3"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 114.30 mm): Globaler Bezeichner "DI4"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 116.84 mm): Globaler Bezeichner "DI5"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(142.24 mm, 119.38 mm): Globaler Bezeichner "DI7"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 81.28 mm): Globaler Bezeichner "AIN1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 83.82 mm): Globaler Bezeichner "AIN2"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 86.36 mm): Globaler Bezeichner "AIN3"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 88.90 mm): Globaler Bezeichner "AIN4"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 91.44 mm): Globaler Bezeichner "AIN5"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 93.98 mm): Globaler Bezeichner "AIN6"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(182.88 mm, 114.30 mm): Globaler Bezeichner "DI1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(279.40 mm, 55.88 mm): Globaler Bezeichner "24V_W"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(279.40 mm, 96.52 mm): Globaler Bezeichner "OUT1"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(279.40 mm, 137.16 mm): Globaler Bezeichner "OUT2"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(279.40 mm, 177.80 mm): Globaler Bezeichner "OUT3"
+[global_label_dangling]: Ein globaler Bezeichner ist nirgendwo sonst im Schaltplan verbunden
+    ; warning
+    @(279.40 mm, 218.44 mm): Globaler Bezeichner "OUT4"
+
+***** Schaltplan /Versorgung/
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(82.55 mm, 66.04 mm): Symbol D2 Pin 2 [A, Passive, Line]
+[pin_to_pin]: Pins vom Typ Power output und Power output sind verbunden
+    ; error
+    @(259.08 mm, 91.44 mm): Symbol #FLG106 Pin 1 [Power output, Line]
+    @(233.68 mm, 68.58 mm): Symbol U1 Pin 9 [-Vout, Power output, Line]
+
+***** Schaltplan /Meldungen/
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 35.56 mm): Symbol D112 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 63.50 mm): Symbol D122 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 91.44 mm): Symbol D132 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 119.38 mm): Symbol D142 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 147.32 mm): Symbol D152 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 175.26 mm): Symbol D162 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 203.20 mm): Symbol D172 Pin 2 [A, Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(128.27 mm, 231.14 mm): Symbol D182 Pin 2 [A, Passive, Line]
+
+***** Schaltplan /Ausgaenge/
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(254.00 mm, 59.69 mm): Symbol R202 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(254.00 mm, 100.33 mm): Symbol R212 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(254.00 mm, 140.97 mm): Symbol R222 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(254.00 mm, 181.61 mm): Symbol R232 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(254.00 mm, 222.25 mm): Symbol R242 Pin 1 [Passive, Line]
+
+***** Schaltplan /Fuehler/
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 40.64 mm): Symbol R312 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 73.66 mm): Symbol R322 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 106.68 mm): Symbol R332 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 139.70 mm): Symbol R342 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 172.72 mm): Symbol R352 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin nicht verbunden
+    ; error
+    @(153.67 mm, 205.74 mm): Symbol R362 Pin 1 [Passive, Line]
+
+***** Schaltplan /Controller/
+
+ ** ERC-Meldungen: 55  Fehler 22  Warnungen 33

@@ -4,6 +4,8 @@
 
 Maschine: PWP R290 APB42 [10]. Stand der Unterlage: 30.12.2026, Entwurf.
 
+**Ausgefüllte Anleitungen:** [Propan-Wärmepumpe R290, 10 kW (Entwurf)](<index.PWP_R290_APB42_[10].md>)
+
 > **ENTWURF:** Die Anlage ist geplant und noch nicht gebaut. Diese Anleitung gilt erst, wenn die Kältefachperson und die Elektrofachperson sie nach der Inbetriebnahme freigegeben haben. Stellen mit [OFFEN: …] müssen vorher ergänzt werden.
 
 ## Das Wichtigste in Kürze

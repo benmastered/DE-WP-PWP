@@ -1,0 +1,227 @@
+** Drc report for pwp-plc.kicad_pcb **
+** Created on 2026-12-31T10:29:42+0100 **
+
+** Found 25 DRC violations **
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(186.0000 mm, 96.6000 mm): Platinen-Text "ENTWURF 2026-12-31" auf F.Silkscreen
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(124.3600 mm, 120.3500 mm): Platinen-Text "24W" auf F.Silkscreen
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(148.0000 mm, 77.0000 mm): Platinen-Text "24S: Speisung Meldekontakte  24W: Watchdog  M: Fühlermasse" auf B.Silkscreen
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(120.6000 mm, 120.1000 mm): Referenzfeld von J3
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(146.0000 mm, 118.2000 mm): Referenzfeld von J2
+[silk_over_copper]: Bestückungsdruck überlappt Lötstoppmaske
+    Lokale Überschreibung; warning
+    @(103.6000 mm, 115.2000 mm): Referenzfeld von U1
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(186.0000 mm, 94.6000 mm): Platinen-Text "PWP-PLC  Rev 0.1" auf F.Silkscreen
+    @(181.9075 mm, 94.6627 mm): Abschnitt von R172 auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(178.2525 mm, 94.6627 mm): Abschnitt von R152 auf F.Silkscreen
+    @(186.0000 mm, 94.6000 mm): Platinen-Text "PWP-PLC  Rev 0.1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(184.8000 mm, 71.6000 mm): Abschnitt von J5 auf F.Silkscreen
+    @(185.1000 mm, 71.7500 mm): Platinen-Text "S1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(185.4000 mm, 71.6000 mm): Abschnitt von J5 auf F.Silkscreen
+    @(185.1000 mm, 71.7500 mm): Platinen-Text "S1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(185.1000 mm, 71.0000 mm): Abschnitt von J5 auf F.Silkscreen
+    @(185.1000 mm, 71.7500 mm): Platinen-Text "S1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(148.0600 mm, 120.4000 mm): Abschnitt von J2 auf F.Silkscreen
+    @(148.3600 mm, 120.3500 mm): Platinen-Text "IN1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(148.3600 mm, 120.3500 mm): Platinen-Text "IN1" auf F.Silkscreen
+    @(148.6600 mm, 120.4000 mm): Abschnitt von J2 auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(148.3600 mm, 121.0000 mm): Abschnitt von J2 auf F.Silkscreen
+    @(148.3600 mm, 120.3500 mm): Platinen-Text "IN1" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(121.5000 mm, 119.0000 mm): Abschnitt von D1 auf F.Fab
+    @(117.8600 mm, 120.3500 mm): Platinen-Text "0V" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(124.3600 mm, 120.3500 mm): Platinen-Text "24W" auf F.Silkscreen
+    @(125.5000 mm, 119.0000 mm): Abschnitt von D2 auf F.Fab
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(124.3600 mm, 120.3500 mm): Platinen-Text "24W" auf F.Silkscreen
+    @(124.0600 mm, 120.4000 mm): Abschnitt von J3 auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(124.3600 mm, 120.3500 mm): Platinen-Text "24W" auf F.Silkscreen
+    @(124.6600 mm, 120.4000 mm): Abschnitt von J3 auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(124.3600 mm, 120.3500 mm): Platinen-Text "24W" auf F.Silkscreen
+    @(124.3600 mm, 121.0000 mm): Abschnitt von J3 auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(121.5000 mm, 119.0000 mm): Abschnitt von D1 auf F.Fab
+    @(120.6000 mm, 120.1000 mm): Referenzfeld von J3
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(110.5600 mm, 120.4000 mm): Abschnitt von J1 auf F.Silkscreen
+    @(110.8600 mm, 120.3500 mm): Platinen-Text "+24" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(110.8600 mm, 121.0000 mm): Abschnitt von J1 auf F.Silkscreen
+    @(110.8600 mm, 120.3500 mm): Platinen-Text "+24" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(111.1600 mm, 120.4000 mm): Abschnitt von J1 auf F.Silkscreen
+    @(110.8600 mm, 120.3500 mm): Platinen-Text "+24" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(121.5000 mm, 119.0000 mm): Abschnitt von D1 auf F.Fab
+    @(117.8600 mm, 120.3500 mm): Platinen-Text "0V" auf F.Silkscreen
+[silk_overlap]: Bestückungsdrucküberlappung
+    Regel: board setup constraints silk; warning
+    @(135.0000 mm, 71.7500 mm): Platinen-Text "A" auf F.Silkscreen
+    @(135.3000 mm, 71.6000 mm): Abschnitt von J4 auf F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 41 Footprint errors **
+[net_conflict]: Das Pad-Netz (/Versorgung/24V_F1) stimmt nicht mit dem im Schaltplan (unconnected-(D1-A1-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(120.0000 mm, 114.7000 mm): Pad 2 [0V] von D1 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A1) stimmt nicht mit dem im Schaltplan (unconnected-(D111-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(154.3300 mm, 119.0000 mm): Pad 2 [0V] von D111 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A2) stimmt nicht mit dem im Schaltplan (unconnected-(D121-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(159.0300 mm, 119.0000 mm): Pad 2 [0V] von D121 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A3) stimmt nicht mit dem im Schaltplan (unconnected-(D131-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(168.4300 mm, 119.0000 mm): Pad 2 [0V] von D131 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A4) stimmt nicht mit dem im Schaltplan (unconnected-(D141-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(173.1300 mm, 119.0000 mm): Pad 2 [0V] von D141 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A5) stimmt nicht mit dem im Schaltplan (unconnected-(D151-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(177.8300 mm, 119.0000 mm): Pad 2 [0V] von D151 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A6) stimmt nicht mit dem im Schaltplan (unconnected-(D161-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(163.7300 mm, 119.0000 mm): Pad 2 [0V] von D161 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A7) stimmt nicht mit dem im Schaltplan (unconnected-(D171-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(182.5300 mm, 119.0000 mm): Pad 2 [0V] von D171 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Meldungen/A8) stimmt nicht mit dem im Schaltplan (unconnected-(D181-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(187.2300 mm, 119.0000 mm): Pad 2 [0V] von D181 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI1) stimmt nicht mit dem im Schaltplan (unconnected-(R112-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(154.2300 mm, 95.7250 mm): Pad 2 [DI1] von R112 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI2) stimmt nicht mit dem im Schaltplan (unconnected-(R122-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(158.9300 mm, 95.7250 mm): Pad 2 [DI2] von R122 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI3) stimmt nicht mit dem im Schaltplan (unconnected-(R132-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(168.3300 mm, 95.7250 mm): Pad 2 [DI3] von R132 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI4) stimmt nicht mit dem im Schaltplan (unconnected-(R142-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(173.0300 mm, 95.7250 mm): Pad 2 [DI4] von R142 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI5) stimmt nicht mit dem im Schaltplan (unconnected-(R152-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(177.7300 mm, 95.7250 mm): Pad 2 [DI5] von R152 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI6) stimmt nicht mit dem im Schaltplan (unconnected-(R162-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(163.6300 mm, 95.7250 mm): Pad 2 [DI6] von R162 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI7) stimmt nicht mit dem im Schaltplan (unconnected-(R172-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(182.4300 mm, 95.7250 mm): Pad 2 [DI7] von R172 auf F.Cu
+[net_conflict]: Das Pad-Netz (DI8) stimmt nicht mit dem im Schaltplan (unconnected-(R182-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(187.1300 mm, 95.7250 mm): Pad 2 [DI8] von R182 auf F.Cu
+[net_conflict]: Das Pad-Netz (24V_W) stimmt nicht mit dem im Schaltplan (unconnected-(D201-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(129.3000 mm, 118.3000 mm): Pad 2 [0V] von D201 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT1) stimmt nicht mit dem im Schaltplan (unconnected-(D211-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(134.3000 mm, 118.3000 mm): Pad 2 [0V] von D211 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT2) stimmt nicht mit dem im Schaltplan (unconnected-(D221-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(139.3000 mm, 118.3000 mm): Pad 2 [0V] von D221 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT3) stimmt nicht mit dem im Schaltplan (unconnected-(D231-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(144.3000 mm, 118.3000 mm): Pad 2 [0V] von D231 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT4) stimmt nicht mit dem im Schaltplan (unconnected-(D241-K-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(149.3000 mm, 118.3000 mm): Pad 2 [0V] von D241 auf F.Cu
+[net_conflict]: Das Pad-Netz (24V_W) stimmt nicht mit dem im Schaltplan (unconnected-(R202-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(131.7000 mm, 115.4375 mm): Pad 1 [24V_W] von R202 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT1) stimmt nicht mit dem im Schaltplan (unconnected-(R212-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(136.7000 mm, 115.4375 mm): Pad 1 [OUT1] von R212 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT2) stimmt nicht mit dem im Schaltplan (unconnected-(R222-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(141.7000 mm, 115.4375 mm): Pad 1 [OUT2] von R222 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT3) stimmt nicht mit dem im Schaltplan (unconnected-(R232-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(146.7000 mm, 115.4375 mm): Pad 1 [OUT3] von R232 auf F.Cu
+[net_conflict]: Das Pad-Netz (OUT4) stimmt nicht mit dem im Schaltplan (unconnected-(R242-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(151.7000 mm, 115.4375 mm): Pad 1 [OUT4] von R242 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN1) stimmt nicht mit dem im Schaltplan (unconnected-(C311-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(182.3000 mm, 74.7750 mm): Pad 1 [AIN1] von C311 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN2) stimmt nicht mit dem im Schaltplan (unconnected-(C321-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(175.3000 mm, 74.7750 mm): Pad 1 [AIN2] von C321 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN3) stimmt nicht mit dem im Schaltplan (unconnected-(C331-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(168.3000 mm, 74.7750 mm): Pad 1 [AIN3] von C331 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN4) stimmt nicht mit dem im Schaltplan (unconnected-(C341-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(161.3000 mm, 74.7750 mm): Pad 1 [AIN4] von C341 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN5) stimmt nicht mit dem im Schaltplan (unconnected-(C351-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(154.3000 mm, 74.7750 mm): Pad 1 [AIN5] von C351 auf F.Cu
+[net_conflict]: Das Pad-Netz (AIN6) stimmt nicht mit dem im Schaltplan (unconnected-(C361-Pad1)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(147.3000 mm, 74.7750 mm): Pad 1 [AIN6] von C361 auf F.Cu
+[net_conflict]: Das Pad-Netz (S1) stimmt nicht mit dem im Schaltplan (unconnected-(R311-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(185.9000 mm, 73.1750 mm): Pad 2 [S1] von R311 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Fuehler/S2) stimmt nicht mit dem im Schaltplan (unconnected-(R321-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(178.9000 mm, 73.1750 mm): Pad 2 [/Fuehler/S2] von R321 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Fuehler/S3) stimmt nicht mit dem im Schaltplan (unconnected-(R331-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(171.9000 mm, 73.1750 mm): Pad 2 [/Fuehler/S3] von R331 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Fuehler/S4) stimmt nicht mit dem im Schaltplan (unconnected-(R341-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(164.9000 mm, 73.1750 mm): Pad 2 [/Fuehler/S4] von R341 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Fuehler/S5) stimmt nicht mit dem im Schaltplan (unconnected-(R351-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(157.9000 mm, 73.1750 mm): Pad 2 [/Fuehler/S5] von R351 auf F.Cu
+[net_conflict]: Das Pad-Netz (/Fuehler/S6) stimmt nicht mit dem im Schaltplan (unconnected-(R361-Pad2)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(150.9000 mm, 73.1750 mm): Pad 2 [/Fuehler/S6] von R361 auf F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U3-NC/PA9-Pad19)) stimmt nicht mit dem im Schaltplan (unconnected-(U3-NC{slash}PA9-Pad19)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(158.8250 mm, 84.0000 mm): Pad 19 [unconnected-(U3-NC/PA9-Pad19)] von U3 auf F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U3-NC/PA10-Pad21)) stimmt nicht mit dem im Schaltplan (unconnected-(U3-NC{slash}PA10-Pad21)) angegebenen Netz überein.
+    Lokale Überschreibung; warning
+    @(158.8250 mm, 85.6000 mm): Pad 21 [unconnected-(U3-NC/PA10-Pad21)] von U3 auf F.Cu
+
+** End of Report **
